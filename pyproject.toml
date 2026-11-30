@@ -1,0 +1,19 @@
+[project]
+name = "python-face-tracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "GustavoSC09", email = "gustavo.costa.191209@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=5.1.0.95",
+]
+
+[project.scripts]
+python-face-tracker = "python_face_tracker:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
