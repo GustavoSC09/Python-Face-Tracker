@@ -21,7 +21,7 @@ classifier to detect faces from a webcam feed.
 Clone the repository and enter the project directory:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/GustavoSC09/Python-Face-Tracker
 cd Python-Face-Tracker
 ```
 
